@@ -1,0 +1,446 @@
+city,lat,lng,country,iso2,admin_name,capital,population,population_proper
+Bratislava,48.1439,17.1097,Slovakia,SK,Bratislava,primary,475503,475503
+Košice,48.7167,21.2500,Slovakia,SK,Košice,admin,229040,229040
+Petržalka,48.1333,17.1167,Slovakia,SK,Bratislava,,114000,114000
+Žilina,49.2228,18.7400,Slovakia,SK,Žilina,admin,108000,82656
+Prešov,49.0017,21.2394,Slovakia,SK,Prešov,admin,84824,84824
+Nitra,48.3069,18.0864,Slovakia,SK,Nitra,admin,77610,77610
+Banská Bystrica,48.7353,19.1453,Slovakia,SK,Banská Bystrica,admin,76018,76018
+Trnava,48.3775,17.5883,Slovakia,SK,Trnava,admin,63803,63803
+Trenčín,48.8919,18.0367,Slovakia,SK,Trenčin,admin,54740,54740
+Martin,49.0650,18.9219,Slovakia,SK,Žilina,minor,51139,51139
+Poprad,49.0594,20.2975,Slovakia,SK,Prešov,minor,49855,49855
+Prievidza,48.7711,18.6217,Slovakia,SK,Nitra,minor,45017,45017
+Zvolen,48.5706,19.1175,Slovakia,SK,Banská Bystrica,minor,39844,39844
+Považská Bystrica,49.1139,18.4417,Slovakia,SK,Nitra,minor,38641,38641
+Nové Zámky,47.9856,18.1578,Slovakia,SK,Nitra,minor,37791,37791
+Michalovce,48.7553,21.9133,Slovakia,SK,Košice,minor,36704,36704
+Spišská Nová Ves,48.9439,20.5675,Slovakia,SK,Košice,minor,35431,35431
+Komárno,47.7633,18.1283,Slovakia,SK,Nitra,,32287,32287
+Levice,48.2164,18.6081,Slovakia,SK,Nitra,minor,31974,31974
+Humenné,48.9358,21.9067,Slovakia,SK,Prešov,minor,31359,31359
+Liptovský Mikuláš,49.0842,19.6022,Slovakia,SK,Žilina,minor,30522,30522
+Bardejov,49.2933,21.2761,Slovakia,SK,Prešov,minor,30267,30267
+Ružomberok,49.0786,19.3083,Slovakia,SK,Žilina,minor,27407,27407
+Piešťany,48.5842,17.8336,Slovakia,SK,Trnava,minor,27301,27301
+Lučenec,48.3286,19.6692,Slovakia,SK,Banská Bystrica,minor,25902,25902
+Topoľčany,48.5542,18.1769,Slovakia,SK,Nitra,minor,25249,25249
+Pezinok,48.2919,17.2661,Slovakia,SK,Bratislava,minor,24900,24900
+Čadca,49.4358,18.7922,Slovakia,SK,Žilina,minor,23328,23328
+Dunajská Streda,47.9944,17.6194,Slovakia,SK,Trnava,minor,23044,23044
+Trebišov,48.6278,21.7172,Slovakia,SK,Košice,minor,22890,22890
+Rimavská Sobota,48.3811,20.0144,Slovakia,SK,Banská Bystrica,minor,22048,22048
+Dubnica nad Váhom,48.9606,18.1739,Slovakia,SK,Nitra,,22023,22023
+Partizánske,48.6258,18.3728,Slovakia,SK,Nitra,minor,21439,21439
+Šaľa,48.1503,17.8775,Slovakia,SK,Nitra,minor,21183,21183
+Vranov nad Topľou,48.8808,21.6733,Slovakia,SK,Prešov,minor,20702,20702
+Hlohovec,48.4333,17.8033,Slovakia,SK,Trnava,minor,20556,20556
+Senec,48.2189,17.3997,Slovakia,SK,Bratislava,minor,20116,20116
+Brezno,48.8039,19.6436,Slovakia,SK,Banská Bystrica,minor,20061,20061
+Senica,48.6806,17.3667,Slovakia,SK,Trnava,minor,19875,19875
+Nové Mesto nad Váhom,48.7547,17.8308,Slovakia,SK,Nitra,minor,19644,19644
+Malacky,48.4358,17.0178,Slovakia,SK,Bratislava,minor,18935,18935
+Snina,48.9881,22.1567,Slovakia,SK,Prešov,minor,18712,18712
+Dolný Kubín,49.2106,19.2975,Slovakia,SK,Žilina,minor,18095,18095
+Žiar nad Hronom,48.5842,18.8608,Slovakia,SK,Banská Bystrica,minor,17578,17578
+Rožňava,48.6583,20.5308,Slovakia,SK,Košice,minor,17569,17569
+Púchov,49.1200,18.3306,Slovakia,SK,Nitra,minor,17068,17068
+Bánovce nad Bebravou,48.7186,18.2581,Slovakia,SK,Nitra,minor,16614,16614
+Handlová,48.7272,18.7619,Slovakia,SK,Nitra,,16199,16199
+Stará Ľubovňa,49.3094,20.6789,Slovakia,SK,Prešov,minor,15938,15938
+Sered’,48.2886,17.7314,Slovakia,SK,Trnava,,15737,15737
+Kežmarok,49.1336,20.4264,Slovakia,SK,Prešov,minor,15552,15552
+Skalica,48.8422,17.2267,Slovakia,SK,Trnava,minor,15471,15471
+Galanta,48.1889,17.7264,Slovakia,SK,Trnava,minor,15277,15277
+Kysucké Nové Mesto,49.2983,18.7867,Slovakia,SK,Žilina,minor,14660,14660
+Levoča,49.0253,20.5881,Slovakia,SK,Prešov,minor,14256,14256
+Detva,48.5514,19.4183,Slovakia,SK,Banská Bystrica,minor,13955,13955
+Šamorín,48.0267,17.3117,Slovakia,SK,Trnava,,13628,13628
+Stupava,48.2747,17.0317,Slovakia,SK,Bratislava,,12595,12595
+Sabinov,49.1061,21.0856,Slovakia,SK,Prešov,minor,12349,12349
+Zlaté Moravce,48.3783,18.3967,Slovakia,SK,Nitra,minor,11946,11946
+Revúca,48.6831,20.1133,Slovakia,SK,Banská Bystrica,minor,11484,11484
+Bytča,49.2242,18.5642,Slovakia,SK,Žilina,minor,11414,11414
+Holíč,48.8122,17.1606,Slovakia,SK,Trnava,,11214,11214
+Veľký Krtíš,48.2150,19.3381,Slovakia,SK,Banská Bystrica,minor,11028,11028
+Myjava,48.7492,17.5644,Slovakia,SK,Nitra,minor,10985,10985
+Nová Dubnica,48.9331,18.1439,Slovakia,SK,Nitra,,10470,10470
+Moldava nad Bodvou,48.6064,21.0003,Slovakia,SK,Košice,,10305,10305
+Svidník,49.3056,21.5678,Slovakia,SK,Prešov,minor,10168,10168
+Stropkov,49.2050,21.6514,Slovakia,SK,Prešov,minor,10067,10067
+Fiľakovo,48.2683,19.8247,Slovakia,SK,Banská Bystrica,,9949,9949
+Štúrovo,47.7992,18.7181,Slovakia,SK,Nitra,,9777,9777
+Banská Štiavnica,48.4581,18.8964,Slovakia,SK,Banská Bystrica,minor,9628,9628
+Šurany,48.0872,18.1861,Slovakia,SK,Nitra,,9562,9562
+Modra,48.3317,17.3089,Slovakia,SK,Bratislava,,9346,9346
+Tvrdošín,49.3343,19.5548,Slovakia,SK,Žilina,minor,8952,8952
+Bernolákovo,48.2083,17.2917,Slovakia,SK,Bratislava,,8801,8801
+Veľké Kapušany,48.5503,22.0847,Slovakia,SK,Košice,,8799,8799
+Krompachy,48.9139,20.8739,Slovakia,SK,Košice,,8739,8739
+Stará Turá,48.7767,17.6961,Slovakia,SK,Nitra,,8724,8724
+Vráble,48.2408,18.3086,Slovakia,SK,Nitra,,8593,8593
+Sečovce,48.7025,21.6567,Slovakia,SK,Košice,,8526,8526
+Veľký Meder,47.8564,17.7706,Slovakia,SK,Trnava,,8446,8446
+Svit,49.0658,20.1872,Slovakia,SK,Prešov,,7743,7743
+Námestovo,49.4028,19.4814,Slovakia,SK,Žilina,minor,7722,7722
+Vrútky,49.1117,18.9183,Slovakia,SK,Žilina,,7511,7511
+Kráľovský Chlmec,48.4231,21.9728,Slovakia,SK,Košice,,7489,7489
+Hurbanovo,47.8756,18.1933,Slovakia,SK,Nitra,,7467,7467
+Jarovnice,49.0500,21.0667,Slovakia,SK,Prešov,,7241,7241
+Turzovka,49.4028,18.6219,Slovakia,SK,Žilina,,7233,7233
+Liptovský Hrádok,49.0375,19.7258,Slovakia,SK,Žilina,,7154,7154
+Šahy,48.0653,18.9514,Slovakia,SK,Nitra,,7069,7069
+Nová Baňa,48.4244,18.6392,Slovakia,SK,Banská Bystrica,,7007,7007
+Ivanka pri Dunaji,48.1889,17.2569,Slovakia,SK,Bratislava,,6971,6971
+Tornaľa,48.4222,20.3303,Slovakia,SK,Banská Bystrica,,6971,6971
+Chorvátský Grob,48.2275,17.2908,Slovakia,SK,Bratislava,,6830,6830
+Želiezovce,48.0486,18.6603,Slovakia,SK,Nitra,,6756,6756
+Krásno nad Kysucou,49.3903,18.8322,Slovakia,SK,Žilina,,6676,6676
+Spišská Belá,49.1858,20.4567,Slovakia,SK,Prešov,,6646,6646
+Lipany,49.1528,20.9619,Slovakia,SK,Prešov,,6480,6480
+Veľký Šariš,49.0383,21.1917,Slovakia,SK,Prešov,,6471,6471
+Turčianske Teplice,48.8589,18.8636,Slovakia,SK,Žilina,minor,6412,6412
+Nemšová,48.9606,18.1164,Slovakia,SK,Nitra,,6335,6335
+Beluša,49.0667,18.3333,Slovakia,SK,Nitra,,6162,6162
+Medzilaborce,49.2708,21.9039,Slovakia,SK,Prešov,minor,5965,5965
+Svätý Jur,48.2519,17.2156,Slovakia,SK,Bratislava,,5941,5941
+Rajec,49.0869,18.6328,Slovakia,SK,Žilina,,5897,5897
+Sobrance,48.7436,22.1808,Slovakia,SK,Košice,minor,5875,5875
+Čaňa,48.6069,21.3250,Slovakia,SK,Košice,,5864,5864
+Žarnovica,48.4800,18.7181,Slovakia,SK,Banská Bystrica,minor,5830,5830
+Vrbové,48.6200,17.7236,Slovakia,SK,Trnava,,5739,5739
+Šaca,48.6328,21.1719,Slovakia,SK,Košice,,5722,5722
+Raková,49.4431,18.7344,Slovakia,SK,Žilina,,5630,5630
+Ilava,48.9936,18.2344,Slovakia,SK,Nitra,minor,5568,5568
+Zákamenné,49.3897,19.3025,Slovakia,SK,Žilina,,5542,5542
+Sládkovičovo,48.2053,17.6442,Slovakia,SK,Trnava,,5415,5415
+Lendak,49.2442,20.3556,Slovakia,SK,Prešov,,5409,5409
+Poltár,48.4306,19.7975,Slovakia,SK,Banská Bystrica,minor,5333,5333
+Veľké Čaníkovce,48.2833,17.3333,Slovakia,SK,Bratislava,,5260,5260
+Skalité,49.5000,18.9000,Slovakia,SK,Žilina,,5247,5247
+Slovenský Grob,48.2500,17.2833,Slovakia,SK,Bratislava,,5202,5202
+Rabča,49.4789,19.4828,Slovakia,SK,Žilina,,5139,5139
+Rovinka,48.1000,17.2333,Slovakia,SK,Bratislava,,5136,5136
+Veľká Lomnica,49.1167,20.3500,Slovakia,SK,Prešov,,5120,5120
+Bojnice,48.7792,18.5833,Slovakia,SK,Nitra,,4978,4978
+Kremnica,48.6997,18.9158,Slovakia,SK,Banská Bystrica,,4934,4934
+Sliač,48.6119,19.1436,Slovakia,SK,Banská Bystrica,,4894,4894
+Brezová pod Bradlom,48.6639,17.5397,Slovakia,SK,Nitra,,4848,4848
+Rudňany,48.8833,20.6833,Slovakia,SK,Košice,,4789,4789
+Sučany,49.1000,18.9917,Slovakia,SK,Žilina,,4711,4711
+Markušovce,48.9167,20.6333,Slovakia,SK,Košice,,4624,4624
+Pavlovce nad Uhom,48.6167,22.0667,Slovakia,SK,Košice,,4620,4620
+Cífer,48.3167,17.5000,Slovakia,SK,Trnava,,4500,4500
+Valaliky,48.6500,21.3000,Slovakia,SK,Košice,,4475,4475
+Čierne,49.5000,18.8167,Slovakia,SK,Žilina,,4419,4419
+Teplička nad Váhom,49.2333,18.8000,Slovakia,SK,Žilina,,4379,4379
+Veľké Zálužie,48.3000,17.9500,Slovakia,SK,Nitra,,4350,4350
+Cabaj-Čápor,48.2500,18.0333,Slovakia,SK,Nitra,,4295,4295
+Strážske,48.8672,21.8244,Slovakia,SK,Košice,,4277,4277
+Komjatice,48.1500,18.1833,Slovakia,SK,Nitra,,4223,4223
+Trenčianska Teplá,48.9333,18.1167,Slovakia,SK,Nitra,,4222,4222
+Nováky,48.7133,18.5394,Slovakia,SK,Nitra,,4197,4197
+Medzev,48.6997,20.8933,Slovakia,SK,Košice,,4107,4107
+Šoporňa,48.2500,17.8167,Slovakia,SK,Trnava,,4081,4081
+Bošany,48.5833,18.2833,Slovakia,SK,Nitra,,4063,4063
+Jelka,48.1431,17.5025,Slovakia,SK,Trnava,,4042,4042
+Kúty,48.6556,17.0194,Slovakia,SK,Trnava,,4036,4036
+Giraltovce,49.1117,21.5183,Slovakia,SK,Prešov,,4001,4001
+Miloslavov,48.1000,17.3000,Slovakia,SK,Bratislava,,4000,4000
+Kanianka,48.8167,18.5833,Slovakia,SK,Nitra,,3974,3974
+Leopoldov,48.4442,17.7675,Slovakia,SK,Trnava,,3973,3973
+Lednické Rovne,49.0667,18.2833,Slovakia,SK,Nitra,,3964,3964
+Trenčianske Teplice,48.9083,18.1686,Slovakia,SK,Nitra,,3955,3955
+Nižná,49.3103,19.5300,Slovakia,SK,Žilina,,3936,3936
+Veľká Ida,48.6000,21.1667,Slovakia,SK,Košice,,3911,3911
+Varín,49.2000,18.8833,Slovakia,SK,Žilina,,3896,3896
+Malinovo,48.1578,17.2989,Slovakia,SK,Bratislava,,3887,3887
+Trstice,48.0167,17.8056,Slovakia,SK,Trnava,,3864,3864
+Bystrany,48.9500,20.7667,Slovakia,SK,Košice,,3824,3824
+Spišské Podhradie,49.0000,20.7517,Slovakia,SK,Prešov,,3791,3791
+Hanušovce nad Topľou,49.0264,21.5003,Slovakia,SK,Prešov,,3777,3777
+Tešedíkovo,48.1061,17.8464,Slovakia,SK,Nitra,,3719,3719
+Veľké Leváre,48.5000,17.0000,Slovakia,SK,Bratislava,,3719,3719
+Čachtice,48.7167,17.7833,Slovakia,SK,Nitra,,3703,3703
+Turna nad Bodvou,48.6006,20.8947,Slovakia,SK,Košice,,3700,3700
+Bánov,48.0500,18.2000,Slovakia,SK,Nitra,,3697,3697
+Ľubotice,49.0167,21.2833,Slovakia,SK,Prešov,,3638,3638
+Tlmače,48.2878,18.5311,Slovakia,SK,Nitra,,3637,3637
+Podbrezová,48.8167,19.5333,Slovakia,SK,Banská Bystrica,,3622,3622
+Rohožník,48.4583,17.1658,Slovakia,SK,Bratislava,,3616,3616
+Čierna nad Tisou,48.4167,22.0964,Slovakia,SK,Košice,,3586,3586
+Trenčianska Turná,48.8506,18.0181,Slovakia,SK,Nitra,,3563,3563
+Zborov,49.3678,21.3058,Slovakia,SK,Prešov,,3533,3533
+Svrčinovec,49.4811,18.7939,Slovakia,SK,Žilina,,3370,3370
+Belá nad Cirochou,48.9667,22.1000,Slovakia,SK,Prešov,,3369,3369
+Rosina,49.1833,18.7667,Slovakia,SK,Žilina,,3329,3329
+Pata,48.2736,17.8272,Slovakia,SK,Trnava,,3253,3253
+Rakúsy,49.1889,20.3833,Slovakia,SK,Prešov,,3177,3177
+Richnava,48.9333,20.9167,Slovakia,SK,Košice,,3171,3171
+Nesluša,49.3167,18.7500,Slovakia,SK,Žilina,,3165,3165
+Špačince,48.4333,17.6167,Slovakia,SK,Trnava,,3110,3110
+Lužianky,48.3333,18.0500,Slovakia,SK,Nitra,,3060,3060
+Dolná Súča,48.9500,18.0333,Slovakia,SK,Nitra,,3059,3059
+Huncovce,49.1167,20.3833,Slovakia,SK,Prešov,,3055,3055
+Nová ľubovňa,49.2711,20.6814,Slovakia,SK,Prešov,,3009,3009
+Likavka,49.1000,19.3167,Slovakia,SK,Žilina,,2987,2987
+Veľký Kýr,48.1833,18.1667,Slovakia,SK,Nitra,,2980,2980
+Veľký Biel,48.2139,17.3597,Slovakia,SK,Bratislava,,2975,2975
+Lehnice,48.0528,17.4556,Slovakia,SK,Trnava,,2965,2965
+Mojmírovce,48.2167,18.0667,Slovakia,SK,Nitra,,2922,2922
+Ivanka pri Nitre,48.2389,18.1186,Slovakia,SK,Nitra,,2868,2868
+Rajecké Teplice,49.1253,18.6822,Slovakia,SK,Žilina,,2841,2841
+Vechec,48.8667,21.6333,Slovakia,SK,Prešov,,2837,2837
+Veľké Kostoľany,48.5044,17.7261,Slovakia,SK,Trnava,,2798,2798
+Krásnohorské Podhradie,48.6500,20.6000,Slovakia,SK,Košice,,2793,2793
+Vyšné Raslavice,49.1500,21.3167,Slovakia,SK,Prešov,,2792,2792
+Pečovská Nová Ves,49.1333,21.0500,Slovakia,SK,Prešov,,2788,2788
+Chminianske Jakubovany,48.9833,21.0000,Slovakia,SK,Prešov,,2775,2775
+Staškov,49.4167,18.7000,Slovakia,SK,Žilina,,2764,2764
+Šarišské Michal’any,49.0692,21.1372,Slovakia,SK,Prešov,,2759,2759
+Bystré,49.0083,21.5417,Slovakia,SK,Prešov,,2745,2745
+Košeca,49.0167,18.2667,Slovakia,SK,Nitra,,2734,2734
+Chynorany,48.6083,18.2667,Slovakia,SK,Nitra,,2725,2725
+Hliník nad Hronom,48.5436,18.7869,Slovakia,SK,Banská Bystrica,,2725,2725
+Tomášov,48.1406,17.3400,Slovakia,SK,Bratislava,,2715,2715
+Jarovce,48.1333,17.1167,Slovakia,SK,Bratislava,,2706,2706
+Podhorany,49.2397,20.4797,Slovakia,SK,Prešov,,2705,2705
+Sečovská Polianka,48.7833,21.7000,Slovakia,SK,Prešov,,2701,2701
+Spišský Štiavnik,48.9950,20.3600,Slovakia,SK,Prešov,,2698,2698
+Viničné,48.2667,17.3000,Slovakia,SK,Bratislava,,2687,2687
+Zeleneč,48.3333,17.6000,Slovakia,SK,Trnava,,2632,2632
+Veľké Brestovany,48.3833,17.6833,Slovakia,SK,Trnava,,2622,2622
+Čaklov,48.9000,21.6333,Slovakia,SK,Prešov,,2620,2620
+Veľká Mača,48.2419,17.6908,Slovakia,SK,Trnava,,2614,2614
+Strečno,49.1881,18.8672,Slovakia,SK,Žilina,,2613,2613
+Žehra,48.9806,20.7917,Slovakia,SK,Prešov,,2602,2602
+Rozhanovce,48.7500,21.3500,Slovakia,SK,Košice,,2591,2591
+Spišský Štvrtok,49.0000,20.4667,Slovakia,SK,Prešov,,2578,2578
+Hamuliakovo,48.0386,17.2531,Slovakia,SK,Trnava,,2568,2568
+Kopčany,48.7875,17.1161,Slovakia,SK,Trnava,,2555,2555
+Soľ,48.9333,21.6000,Slovakia,SK,Prešov,,2554,2554
+Solčany,48.5258,17.8975,Slovakia,SK,Nitra,,2553,2553
+Ladce,49.0333,18.2833,Slovakia,SK,Nitra,,2514,2514
+Dolné Vestenice,48.7000,18.4000,Slovakia,SK,Nitra,,2495,2495
+Sačurov,48.8167,21.7000,Slovakia,SK,Prešov,,2478,2478
+Klin,49.4403,19.4833,Slovakia,SK,Žilina,,2475,2475
+Hviezdoslavov,48.0675,17.3481,Slovakia,SK,Trnava,,2472,2472
+Batizovce,49.0750,20.2000,Slovakia,SK,Prešov,,2457,2457
+Moravany nad Váhom,48.6028,17.8639,Slovakia,SK,Trnava,,2440,2440
+Soblahov,48.8667,18.0833,Slovakia,SK,Nitra,,2408,2408
+Bučany,48.4167,17.7167,Slovakia,SK,Trnava,,2386,2386
+Svinia,49.0167,21.1333,Slovakia,SK,Prešov,,2384,2384
+Zavar,48.3500,17.6833,Slovakia,SK,Trnava,,2383,2383
+Lehota,48.3167,18.0000,Slovakia,SK,Nitra,,2382,2382
+Kysucký Lieskovec,49.3333,18.8167,Slovakia,SK,Žilina,,2378,2378
+Zubrohlava,49.4500,19.5167,Slovakia,SK,Žilina,,2354,2354
+Jaslovské Bohunice,48.4761,17.6500,Slovakia,SK,Trnava,,2337,2337
+Jesenské,48.3041,20.0732,Slovakia,SK,Banská Bystrica,,2335,2335
+Ostrovany,49.0667,21.1167,Slovakia,SK,Prešov,,2320,2320
+Pruské,49.0333,18.2167,Slovakia,SK,Nitra,,2310,2310
+Brodské,48.6944,17.0111,Slovakia,SK,Trnava,,2303,2303
+Stráne pod Tatrami,49.1583,20.3667,Slovakia,SK,Prešov,,2289,2289
+Hliník,48.2833,17.2167,Slovakia,SK,Bratislava,,2287,2287
+Marianka,48.2481,17.0600,Slovakia,SK,Bratislava,,2284,2284
+Krížová Ves,49.1889,20.4861,Slovakia,SK,Prešov,,2281,2281
+Veľké Šúrovce,48.3333,17.7167,Slovakia,SK,Trnava,,2277,2277
+Kamenica nad Cirochou,48.9333,22.0000,Slovakia,SK,Prešov,,2275,2275
+Madunice,48.5167,17.8000,Slovakia,SK,Trnava,,2274,2274
+Matúškovo,48.1678,17.7328,Slovakia,SK,Trnava,,2262,2262
+Hrnčiarovce nad Parnou,48.3500,17.5667,Slovakia,SK,Trnava,,2237,2237
+Zbehy,48.3631,18.0192,Slovakia,SK,Nitra,,2222,2222
+Suchá nad Parnou,48.4097,17.4897,Slovakia,SK,Trnava,,2202,2202
+Spišská Stará Ves,49.3836,20.3628,Slovakia,SK,Prešov,,2202,2202
+Výčapy-Opatovce,48.4167,18.0833,Slovakia,SK,Nitra,,2197,2197
+Nitrianske Hrnčiarovce,48.3333,18.1333,Slovakia,SK,Nitra,,2196,2196
+Kapušany,49.0436,21.3333,Slovakia,SK,Prešov,,2187,2187
+Zborov nad Bystricou,49.3828,18.8819,Slovakia,SK,Žilina,,2187,2187
+Sihelné,49.5000,19.4333,Slovakia,SK,Žilina,,2182,2182
+Branč,48.2167,18.1500,Slovakia,SK,Nitra,,2168,2168
+Fintice,49.0500,21.3000,Slovakia,SK,Prešov,,2167,2167
+Majcichov,48.2833,17.6333,Slovakia,SK,Trnava,,2163,2163
+Banka,48.5831,17.8497,Slovakia,SK,Trnava,,2158,2158
+Rimavská Seč,48.3000,20.2500,Slovakia,SK,Banská Bystrica,,2148,2148
+Vojčice,48.6833,21.7167,Slovakia,SK,Košice,,2139,2139
+Spišské Tomášovce,48.9500,20.4667,Slovakia,SK,Košice,,2110,2110
+Váhovce,48.2514,17.7803,Slovakia,SK,Trnava,,2097,2097
+Trhovište,48.7000,21.8167,Slovakia,SK,Košice,,2090,2090
+Lisková,49.0883,19.3519,Slovakia,SK,Žilina,,2061,2061
+Kendice,48.9167,21.2500,Slovakia,SK,Trnava,,2012,2012
+Lemešany,48.8500,21.2667,Slovakia,SK,Prešov,,1995,1995
+Petrovany,48.9167,21.2667,Slovakia,SK,Prešov,,1976,1976
+Ďurkov,48.7167,21.2500,Slovakia,SK,Košice,,1926,1926
+Nitrianske Rudno,48.8000,18.4833,Slovakia,SK,Nitra,,1925,1925
+Stráňavy,49.1833,18.8167,Slovakia,SK,Žilina,,1916,1916
+Golianovo,48.2667,18.2000,Slovakia,SK,Nitra,,1892,1892
+Veľký Lapáš,48.3000,18.1833,Slovakia,SK,Nitra,,1887,1887
+Hlinné,48.9500,21.5833,Slovakia,SK,Prešov,,1887,1887
+Báhoň,48.3083,17.4417,Slovakia,SK,Bratislava,,1879,1879
+Lietavská Lúčka,49.1667,18.7167,Slovakia,SK,Žilina,,1878,1878
+Harichovce,48.9667,20.5833,Slovakia,SK,Prešov,,1842,1842
+Kráľová nad Váhom,48.1689,17.8442,Slovakia,SK,Nitra,,1828,1828
+Geča,48.6333,21.3167,Slovakia,SK,Košice,,1822,1822
+Rudina,49.2872,18.7436,Slovakia,SK,Žilina,,1814,1814
+Nacina Ves,48.8167,21.8500,Slovakia,SK,Košice,,1808,1808
+Jacovce,48.5833,18.1500,Slovakia,SK,Nitra,,1805,1805
+Slavošovce,48.7167,20.2833,Slovakia,SK,Košice,,1797,1797
+Ludanice,48.4972,18.1186,Slovakia,SK,Nitra,,1794,1794
+Župčany,49.0167,21.1667,Slovakia,SK,Prešov,,1793,1793
+Košúty,48.1667,17.6583,Slovakia,SK,Trnava,,1793,1793
+Diviacka Nová Ves,48.7500,18.5000,Slovakia,SK,Nitra,,1790,1790
+Šintava,48.2833,17.7667,Slovakia,SK,Trnava,,1754,1754
+Kriváň,48.5306,19.4472,Slovakia,SK,Banská Bystrica,,1752,1752
+Malý Šariš,49.0167,21.1833,Slovakia,SK,Prešov,,1746,1746
+Krížovany nad Dudváhom,48.3250,17.6583,Slovakia,SK,Trnava,,1745,1745
+Krušovce,48.5917,18.2056,Slovakia,SK,Nitra,,1745,1745
+Kvetoslavov,48.0583,17.3417,Slovakia,SK,Trnava,,1744,1744
+Michaľany,48.5056,21.6139,Slovakia,SK,Košice,,1744,1744
+Spišský Hrhov,49.0017,20.6403,Slovakia,SK,Prešov,,1743,1743
+Žabokreky nad Nitrou,48.6250,18.3000,Slovakia,SK,Nitra,,1738,1738
+Lazany,48.8167,18.6167,Slovakia,SK,Nitra,,1735,1735
+Zemianske Kostoľany,48.6833,18.5333,Slovakia,SK,Nitra,,1733,1733
+Sebedražie,48.7167,18.6333,Slovakia,SK,Nitra,,1715,1715
+Štvrtok na Ostrove,48.1000,17.3500,Slovakia,SK,Trnava,,1714,1714
+Kuzmice,48.5828,21.5700,Slovakia,SK,Košice,,1704,1704
+Malá Ida,48.6667,21.1667,Slovakia,SK,Košice,,1701,1701
+Vidiná,48.3667,19.6500,Slovakia,SK,Banská Bystrica,,1694,1694
+Červeník,48.4500,17.7500,Slovakia,SK,Trnava,,1685,1685
+Nová Lesná,49.1222,20.2672,Slovakia,SK,Prešov,,1657,1657
+Reca,48.2325,17.4478,Slovakia,SK,Bratislava,,1656,1656
+Dolná Streda,48.2697,17.7542,Slovakia,SK,Trnava,,1654,1654
+Dolný Hričov,49.2333,18.6333,Slovakia,SK,Žilina,,1651,1651
+Konská,49.1139,18.6778,Slovakia,SK,Žilina,,1650,1650
+Dulovce,47.8667,18.2667,Slovakia,SK,Nitra,,1648,1648
+Janovce,49.0175,20.4300,Slovakia,SK,Prešov,,1647,1647
+Nižný Hrabovec,48.8500,21.7667,Slovakia,SK,Prešov,,1640,1640
+Častkovce,48.6833,17.7833,Slovakia,SK,Nitra,,1639,1639
+Bidovce,48.7333,21.4333,Slovakia,SK,Košice,,1629,1629
+Ražňany,49.0833,21.0833,Slovakia,SK,Prešov,,1625,1625
+Andovce,47.9942,18.1064,Slovakia,SK,Nitra,,1623,1623
+Vavrečka,49.3833,19.4667,Slovakia,SK,Žilina,,1620,1620
+Svederník,49.2667,18.6500,Slovakia,SK,Žilina,,1614,1614
+Voderady,48.2833,17.5667,Slovakia,SK,Trnava,,1609,1609
+Lietava,49.1667,18.6833,Slovakia,SK,Žilina,,1601,1601
+Svinná,48.7858,18.1631,Slovakia,SK,Nitra,,1591,1591
+Švábovce,49.0269,20.3561,Slovakia,SK,Prešov,,1589,1589
+Trakovice,48.4333,17.7000,Slovakia,SK,Trnava,,1581,1581
+Nižná Myšľa,48.6236,21.3653,Slovakia,SK,Košice,,1568,1568
+Kováčová,48.5944,19.0917,Slovakia,SK,Banská Bystrica,,1565,1565
+Torysa,49.1667,20.8833,Slovakia,SK,Prešov,,1559,1559
+Opatovce nad Nitrou,48.7667,18.5667,Slovakia,SK,Nitra,,1552,1552
+Kolíňany,48.3667,18.2000,Slovakia,SK,Nitra,,1551,1551
+Úľany nad Žitavou,48.1000,18.2500,Slovakia,SK,Nitra,,1533,1533
+Radola,49.2917,18.7944,Slovakia,SK,Žilina,,1521,1521
+Rybany,48.6667,18.2500,Slovakia,SK,Nitra,,1517,1517
+Varhaňovce,48.8500,21.3667,Slovakia,SK,Prešov,,1504,1504
+Veľké Trakany,48.3833,22.1000,Slovakia,SK,Košice,,1495,1495
+Starý Tekov,48.2500,18.5333,Slovakia,SK,Nitra,,1495,1495
+Tovarníky,48.5667,18.1500,Slovakia,SK,Nitra,,1488,1488
+Preseľany,48.4508,18.0835,Slovakia,SK,Nitra,,1479,1479
+Veľký Slavkov,49.1000,20.2833,Slovakia,SK,Prešov,,1477,1477
+Trstené pri Hornáde,48.5667,21.3333,Slovakia,SK,Košice,,1471,1471
+Kysak,48.8583,21.2167,Slovakia,SK,Košice,,1469,1469
+Krakovany,48.6106,17.7553,Slovakia,SK,Trnava,,1467,1467
+Kalinkovo,48.0667,17.2500,Slovakia,SK,Bratislava,,1467,1467
+Kútniky,47.9767,17.6608,Slovakia,SK,Trnava,,1466,1466
+Bohdanovce nad Trnavou,48.4333,17.5500,Slovakia,SK,Trnava,,1465,1465
+Gbelany,49.2122,18.8483,Slovakia,SK,Žilina,,1449,1449
+Klasov,48.2833,18.2667,Slovakia,SK,Nitra,,1426,1426
+Čierna Voda,48.1269,17.6511,Slovakia,SK,Trnava,,1424,1424
+Dulova Ves,48.9500,21.3000,Slovakia,SK,Prešov,,1422,1422
+Sedliská,48.9000,21.7333,Slovakia,SK,Prešov,,1422,1422
+Bojničky,48.4000,17.8000,Slovakia,SK,Trnava,,1421,1421
+Gánovce,49.0319,20.3236,Slovakia,SK,Prešov,,1404,1404
+Urmince,48.5333,18.1000,Slovakia,SK,Nitra,,1402,1402
+Hronské Kľačany,48.2333,18.5667,Slovakia,SK,Nitra,,1401,1401
+Kamenná Poruba,48.8469,21.6514,Slovakia,SK,Prešov,,1390,1390
+Horná Streda,48.6567,17.8422,Slovakia,SK,Nitra,,1384,1384
+Ždaňa,48.6000,21.3500,Slovakia,SK,Košice,,1383,1383
+Dudince,48.1667,18.8828,Slovakia,SK,Banská Bystrica,,1380,1380
+Veľké Dvorníky,48.0000,17.6500,Slovakia,SK,Trnava,,1374,1374
+Jurské,49.2000,20.3583,Slovakia,SK,Prešov,,1372,1372
+Dlhé Klčovo,48.8000,21.7500,Slovakia,SK,Prešov,,1372,1372
+Sokolovce,48.5333,17.8500,Slovakia,SK,Trnava,,1368,1368
+Sokoľany,48.6167,21.2333,Slovakia,SK,Košice,,1361,1361
+Istebné,49.2167,19.2167,Slovakia,SK,Žilina,,1359,1359
+Predmier,49.2000,18.5333,Slovakia,SK,Žilina,,1357,1357
+Sverepec,49.0778,18.4056,Slovakia,SK,Nitra,,1356,1356
+Mirkovce,48.9000,21.3333,Slovakia,SK,Prešov,,1356,1356
+Biel,48.4167,22.0500,Slovakia,SK,Košice,,1352,1352
+Košické Olšany,48.7317,21.3431,Slovakia,SK,Košice,,1348,1348
+Podvysoká,49.4167,18.6667,Slovakia,SK,Žilina,,1347,1347
+Mojzesovo,48.1333,18.2333,Slovakia,SK,Nitra,,1346,1346
+Kavečany,48.7833,21.2167,Slovakia,SK,Košice,,1346,1346
+Trebatice,48.5967,17.7528,Slovakia,SK,Trnava,,1340,1340
+Nová Ves nad Žitavou,48.2833,18.3333,Slovakia,SK,Nitra,,1338,1338
+Košťany nad Turcom,49.0333,18.9000,Slovakia,SK,Žilina,,1336,1336
+Vyšná Šebastová,49.0167,21.3333,Slovakia,SK,Prešov,,1335,1335
+Brekov,48.9000,21.8333,Slovakia,SK,Prešov,,1332,1332
+Hrubá Borša,48.1833,17.4833,Slovakia,SK,Bratislava,,1323,1323
+Výborná,49.2333,20.3958,Slovakia,SK,Prešov,,1316,1316
+Mojš,49.2000,18.8167,Slovakia,SK,Žilina,,1311,1311
+Hencovce,48.8833,21.7333,Slovakia,SK,Prešov,,1311,1311
+Pravenec,48.8500,18.6500,Slovakia,SK,Nitra,,1305,1305
+Liptovský Svätý Peter,49.0528,19.7333,Slovakia,SK,Žilina,,1303,1303
+Vlkanová,48.6667,19.1500,Slovakia,SK,Banská Bystrica,,1293,1293
+Vydrník,49.0011,20.4042,Slovakia,SK,Prešov,,1288,1288
+Čičava,48.9167,21.6667,Slovakia,SK,Prešov,,1288,1288
+Budimír,48.8000,21.3000,Slovakia,SK,Košice,,1288,1288
+Opoj,48.3000,17.6500,Slovakia,SK,Trnava,,1269,1269
+Chminianska Nová Ves,49.0000,21.0833,Slovakia,SK,Prešov,,1259,1259
+Lubeník,48.6667,20.2000,Slovakia,SK,Banská Bystrica,,1257,1257
+Čechynce,48.2500,18.1667,Slovakia,SK,Nitra,,1255,1255
+Kokšov-Bakša,48.6500,21.3167,Slovakia,SK,Košice,,1251,1251
+Družstevná pri Hornáde,48.7111,21.2444,Slovakia,SK,Košice,,1247,1247
+Vtáčkovce,48.8500,21.3833,Slovakia,SK,Košice,,1243,1243
+Pohronský Ruskov,47.9833,18.6667,Slovakia,SK,Nitra,,1241,1241
+Kračúnovce,49.1000,21.5000,Slovakia,SK,Prešov,,1239,1239
+Šarišské Dravce,49.1667,20.8667,Slovakia,SK,Prešov,,1217,1217
+Tureň,48.1911,17.3894,Slovakia,SK,Bratislava,,1214,1214
+Brvnište,49.2167,18.4333,Slovakia,SK,Nitra,,1214,1214
+Malý Lapáš,48.3000,18.1833,Slovakia,SK,Nitra,,1206,1206
+Žabokreky,49.0333,18.9333,Slovakia,SK,Žilina,,1206,1206
+Dolné Kočkovce,49.1000,18.3167,Slovakia,SK,Nitra,,1205,1205
+Ostrov,48.6292,17.7658,Slovakia,SK,Trnava,,1204,1204
+Hvozdnica,49.2167,18.4833,Slovakia,SK,Žilina,,1199,1199
+Vŕbnica,48.6833,21.8833,Slovakia,SK,Košice,,1194,1194
+Jasenica,49.1797,18.4500,Slovakia,SK,Nitra,,1191,1191
+Malé Dvorníky,48.0111,17.6431,Slovakia,SK,Trnava,,1182,1182
+Jamník,48.9433,20.6625,Slovakia,SK,Prešov,,1179,1179
+Zamarovce,48.9167,18.0500,Slovakia,SK,Nitra,,1163,1163
+Čakajovce,48.3667,18.0333,Slovakia,SK,Nitra,,1163,1163
+Pobedim,48.6500,17.8000,Slovakia,SK,Nitra,,1158,1158
+Teplička,48.9100,20.5889,Slovakia,SK,Košice,,1157,1157
+Kráľovce,48.8033,21.3300,Slovakia,SK,Košice,,1149,1149
+Borša,48.3953,21.7083,Slovakia,SK,Košice,,1146,1146
+Zvolenské Nemce,48.7625,19.1853,Slovakia,SK,Banská Bystrica,,1142,1142
+Vyšný Žipov,48.9833,21.5833,Slovakia,SK,Prešov,,1142,1142
+Dunajov,49.3667,18.8167,Slovakia,SK,Žilina,,1136,1136
+Fričovce,49.0167,20.9667,Slovakia,SK,Prešov,,1136,1136
+Bohdanovce,48.6500,21.4000,Slovakia,SK,Košice,,1127,1127
+Malý Slavkov,49.1361,20.3889,Slovakia,SK,Prešov,,1126,1126
+Malachov,48.7167,19.0833,Slovakia,SK,Banská Bystrica,,1117,1117
+Príbovce,49.0000,18.8833,Slovakia,SK,Žilina,,1102,1102
+Záhradné,49.0833,21.2667,Slovakia,SK,Prešov,,1101,1101
+Machulince,48.4167,18.4333,Slovakia,SK,Nitra,,1101,1101
+Podtureň,49.0500,19.7000,Slovakia,SK,Žilina,,1094,1094
+Hrušovany,48.4364,18.0939,Slovakia,SK,Nitra,,1092,1092
+Snežnica,49.2667,18.7833,Slovakia,SK,Žilina,,1085,1085
+Záborské,48.9500,21.3000,Slovakia,SK,Prešov,,1080,1080
+Ratnovce,48.5667,17.8500,Slovakia,SK,Trnava,,1079,1079
+Stožok,48.5000,19.3500,Slovakia,SK,Banská Bystrica,,1074,1074
+Nededza,49.2167,18.8333,Slovakia,SK,Žilina,,1070,1070
+Rokycany,48.9611,21.1419,Slovakia,SK,Prešov,,1064,1064
+Veľké Orvište,48.6167,17.8000,Slovakia,SK,Trnava,,1060,1060
+Markovce,48.5833,21.8500,Slovakia,SK,Košice,,1058,1058
+Gerlachov,49.3208,21.1103,Slovakia,SK,Prešov,,1056,1056
+Mikušovce,49.0632,18.2074,Slovakia,SK,Nitra,,1050,1050
+Streženice,49.1000,18.3000,Slovakia,SK,Nitra,,1046,1046
+Hrubý Šúr,48.1697,17.4208,Slovakia,SK,Bratislava,,1038,1038
+Malý Slivník,49.1167,21.2667,Slovakia,SK,Prešov,,1032,1032
+Divinka,49.2500,18.7000,Slovakia,SK,Žilina,,1022,1022
+Dražkovce,49.0500,18.9667,Slovakia,SK,Žilina,,1019,1019
+Dolná Breznica,49.0833,18.2667,Slovakia,SK,Nitra,,1004,1004
+Jablonec,48.3333,17.4500,Slovakia,SK,Bratislava,,1004,1004
+Chmiňany,49.0000,21.0667,Slovakia,SK,Prešov,,1003,1003
+Hradište,48.6833,18.3750,Slovakia,SK,Nitra,,1003,1003
